@@ -36,7 +36,11 @@
 
 ## Stage 5–7 — Publish and portfolio
 
-Pending authentication, deployment, and live verification.
+- [x] Public GitHub repository created and pushed: https://github.com/almondaja/ghostping
+- [x] Vercel production deployment ready and HTTP 200 verified: https://ghostping-eta.vercel.app/
+- [x] Live Playwright flow passed: fault detection, complete Domino Database mission (score 980), clean console.
+- [ ] Portfolio branch, lint/build, push, and pull request (pending).
+
 
 
 
