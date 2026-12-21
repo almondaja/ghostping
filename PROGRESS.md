@@ -23,7 +23,9 @@
 
 ## Stage 3 — UI and differentiators
 
-Pending implementation.
+- [x] Responsive IoT workbench UI with topology map, Chaos controls, Chart.js metrics, incident/alert logs, and metric definitions.
+- [x] Four missions with scoring, bounded incident replay, template postmortem with Markdown copy, and Bit hints.
+- [x] Keyboard focus, textual status/symbols, reduced-motion CSS, and portfolio link included.
 
 ## Stage 4 — Verification
 
@@ -32,4 +34,5 @@ Pending implementation.
 ## Stage 5–7 — Publish and portfolio
 
 Pending authentication, deployment, and live verification.
+
 
