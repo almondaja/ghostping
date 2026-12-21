@@ -29,10 +29,14 @@
 
 ## Stage 4 — Verification
 
-Pending implementation.
+- [x] Lint, strict typecheck, 11 Vitest tests, and Next.js static production build pass.
+- [x] Playwright main flow, complete Domino Database mission, console checks, and 360/768/1440 px screenshots pass.
+- [x] Soak test: 600 simulated ticks at 20x; replay maximum 299; heap after GC 11,787,632 to 12,172,628 bytes.
+- [x] Initial soak-test CDP response-shape error was corrected; final soak test passes.
 
 ## Stage 5–7 — Publish and portfolio
 
 Pending authentication, deployment, and live verification.
+
 
 
