@@ -17,7 +17,9 @@
 
 ## Stage 2 — Core engine and tests
 
-Pending implementation.
+- [x] Pure deterministic simulation engine and Web Worker loop.
+- [x] Vitest coverage for seed reproducibility, dependency cascade, metrics, alert rules, missions, and duration expiry.
+- [x] Typecheck and lint pass; 10 unit tests pass.
 
 ## Stage 3 — UI and differentiators
 
@@ -30,3 +32,4 @@ Pending implementation.
 ## Stage 5–7 — Publish and portfolio
 
 Pending authentication, deployment, and live verification.
+
